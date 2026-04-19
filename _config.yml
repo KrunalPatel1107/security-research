@@ -1,0 +1,10 @@
+title: "The AI-Orchestrated Central Security Nervous System"
+description: "A next-generation enterprise security architecture built on Everything-as-Code, deterministic gatekeeping, and multi-agent orchestration"
+author: Krunal Patel
+
+# Update this url after you create your new GitHub repo and enable Pages
+url: "https://krunalpatel1107.github.io"
+baseurl: ""
+
+markdown: kramdown
+highlighter: rouge
