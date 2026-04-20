@@ -2,9 +2,13 @@
 
 *A next-generation enterprise security architecture built on Everything-as-Code, deterministic gatekeeping, and multi-agent orchestration*
 
+**Author:** Krunal Patel — Team Lead, Cybersecurity @ BrokerLink
+
 ---
 
 *Central Security Nervous System — White Paper* | April 2026
+
+> **Author's note:** This is a thought experiment, not a prescription. I'm sharing it to learn from people who've actually built in this space.
 
 ---
 
