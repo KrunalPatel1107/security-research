@@ -4,6 +4,8 @@
 
 **Author:** Krunal Patel — Team Lead, Cybersecurity @ BrokerLink
 
+![Central Security Nervous System](assets/hero.png)
+
 ---
 
 *Central Security Nervous System — White Paper* | April 2026

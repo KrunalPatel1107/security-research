@@ -4,7 +4,7 @@ author: Krunal Patel
 
 # Update this url after you create your new GitHub repo and enable Pages
 url: "https://krunalpatel1107.github.io"
-baseurl: ""
+baseurl: "/AI-Orchestrated-SecuritySystems"
 
 markdown: kramdown
 highlighter: rouge
